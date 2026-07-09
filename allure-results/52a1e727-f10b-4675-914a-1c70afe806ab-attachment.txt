@@ -1,0 +1,16 @@
+Serialized User:
+{
+  "id": 102,
+  "name": "bharath",
+  "email": "bharath@example.com",
+  "skills": [
+    "java",
+    "python",
+    "javascript"
+  ],
+  "city": "hyderabad",
+  "mobile no": "8886497593",
+  "alternative mobile no": "8886491533",
+  "isActive": true
+}
+ID 102 does NOT have API Testing skill
