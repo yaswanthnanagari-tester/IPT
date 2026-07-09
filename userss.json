@@ -1,0 +1,14 @@
+[
+    
+{
+    "id": 109,
+    "name": "surya",
+    "email": "surya@example.com",
+    "skills": ["java", "python", "playwright","API Testing"],
+    "city": "Chennai",
+    "mobile no": "1276798039",
+    "alternative mobile no": "1286491533",
+    "isActive": true
+  }
+
+]
